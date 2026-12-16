@@ -2,12 +2,13 @@
 
 All notable changes to this project are documented here.
 
-## 15.12.2026
+## 16.12.2026
 
 ### Marketplace
 
 NEW: Enable long path support snippet, lifting the 260 character path limit on Windows 10, Windows 11 and Server 2019 through 2025
 NEW: Decrease menu show delay in Default User Optimizations, which drops the menu delay from 400 to 200 milliseconds for new profiles
+FIX: The Default User Optimizations and Visual Optimizations snippets recognize Windows 11 22H2 and 23H2, using the same exact builds as the default template
 
 ## 13.11.2026
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Metadata>
-    <Version>2026.826.2215</Version>
+    <Version>2026.1216.1127</Version>
     <SchemaVersion>1</SchemaVersion>
     <Id>71cd07f1-b97c-4716-9ebc-8d21acb51be1</Id>
     <Name>Enable long path support</Name>

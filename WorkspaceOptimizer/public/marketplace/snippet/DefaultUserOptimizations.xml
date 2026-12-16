@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Metadata>
-    <Version>2026.730.2117</Version>
+    <Version>2026.1216.1127</Version>
     <SchemaVersion>1</SchemaVersion>
     <Id>f6d7f464-e2f3-4783-806e-209e5006684c</Id>
     <Name>Default User Optimizations</Name>
@@ -22,8 +22,13 @@ NOTE: This only has effect on new user profiles!</Description>
       <Abbreviation>W11</Abbreviation>
       <ServerOS>0</ServerOS>
       <Builds>
-        <BuildStartsWith>21</BuildStartsWith>
-        <BuildStartsWith>26</BuildStartsWith>
+        <BuildStartsWith>22000</BuildStartsWith>
+        <BuildStartsWith>22621</BuildStartsWith>
+        <BuildStartsWith>22631</BuildStartsWith>
+        <BuildStartsWith>26100</BuildStartsWith>
+        <BuildStartsWith>26200</BuildStartsWith>
+        <BuildStartsWith>26300</BuildStartsWith>
+        <BuildStartsWith>28000</BuildStartsWith>
       </Builds>
     </OS>
     <OS>
