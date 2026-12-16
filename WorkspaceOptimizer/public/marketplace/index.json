@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Workspace Optimizer Catalog",
-  "updated": "2026-11-13",
+  "updated": "2026-12-16",
   "entries": [
     {
       "id": "f6d7f464-e2f3-4783-806e-209e5006684c",
@@ -9,15 +9,30 @@
       "name": "Default User Optimizations",
       "url": "snippet/DefaultUserOptimizations.xml",
       "description": "Default user profile settings as described in\nhttps://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/remote-desktop-services-vdi-optimize-configuration\nNOTE: This only has effect on new user profiles!",
-      "version": "2026.730.2117",
+      "version": "2026.1216.1127",
       "author": "John Billekens Consultancy",
       "category": "Default User Optimizations",
       "tags": [
         "telemetry",
         "performance"
       ],
-      "itemCount": 31,
-      "sha256": "54f250c4fb673cc7f6d7ea62894352ad77a855d47fd0beea4d1b60ac92b8eeb4"
+      "itemCount": 32,
+      "sha256": "6bebcdcbeacd791efd80d0d86f1c6a0499fabf0edbd0b5e73cf87d912a6d5729"
+    },
+    {
+      "id": "71cd07f1-b97c-4716-9ebc-8d21acb51be1",
+      "kind": "snippet",
+      "name": "Enable long path support",
+      "url": "snippet/EnableLongPathSupport.xml",
+      "description": "Enable the long path (260+ character limit) support",
+      "version": "2026.1216.1127",
+      "author": "John Billekens Consultancy",
+      "category": "Windows Explorer",
+      "tags": [
+        "Configuration"
+      ],
+      "itemCount": 1,
+      "sha256": "1ee0ade7cf1c16f10e084716292a1794e0653b1e3f2f473200adb1e7776cb9d2"
     },
     {
       "id": "f0d453d3-bd0d-4c7f-b79c-6001c0c89fd0",
@@ -25,7 +40,7 @@
       "name": "Visual Optimizations",
       "url": "snippet/VisualEffects.xml",
       "description": "Optimizes performance by disabling many of the Windows visual effects, such as animations and shadows.\nIMPORTANT: These settings will only be in-effect for new user profiles. Not existing user profiles.",
-      "version": "2026.726.2102",
+      "version": "2026.1216.1127",
       "author": "John Billekens Consultancy",
       "category": "Visual Effects",
       "tags": [
@@ -33,7 +48,7 @@
         "Graphics"
       ],
       "itemCount": 17,
-      "sha256": "9c75d60d63ab2ab01802277f68f490b1a860cb1ba0a8cc59cbc19f345a45be58"
+      "sha256": "642bb1d817d7181ddfa0051a2e02fb50e4a170366993f7ebc18b1d238a4680a4"
     },
     {
       "id": "7aa42628-955f-4112-bcc7-837faa2fdd32",
